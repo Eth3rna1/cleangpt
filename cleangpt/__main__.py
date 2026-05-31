@@ -8,4 +8,4 @@ if __name__ == "__main__":
     text = get_text_from_gui()
     clean_text = clean_text(text, memo)
     memo.save()
-    print(clean_text)
+    print(clean_text.strip())
