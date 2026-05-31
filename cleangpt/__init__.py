@@ -1,3 +1,3 @@
-from .src import clean_text
+from . import src
 from . import gui
 from . import memo

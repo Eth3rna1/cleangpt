@@ -1,15 +1,11 @@
 import os
-import json # storing as JSON files
+import json  # storing as JSON files
 
 DEFAULT_FILE_NAME = f"%USERPROFILE%/.cleangpt.json"
 
 
-DEFAULT_REPLACEMENTS = {
-    "\u2014": ", ",
-    "\u2019": "'",
-    "\u201c": "\"",
-    "\u201d": "\""
-}
+DEFAULT_REPLACEMENTS = {"\u2014": ", ", "\u2019": "'", "\u201c": '"', "\u201d": '"'}
+
 
 class Memo:
     def __init__(self, loc):
@@ -24,7 +20,6 @@ class Memo:
 
         # loading the default replacement characters
         self.data |= DEFAULT_REPLACEMENTS
-        
 
     def contains(self, key):
         return key in self.data
