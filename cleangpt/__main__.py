@@ -1,4 +1,4 @@
-from cleangpt import clean_text
+from cleangpt.src import clean_text
 from cleangpt.gui import get_text_from_gui
 from cleangpt.memo import Memo, DEFAULT_FILE_NAME
 
