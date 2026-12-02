@@ -4,7 +4,7 @@ import json  # storing as JSON files
 DEFAULT_FILE_NAME = f"%USERPROFILE%/.cleangpt.json"
 
 
-DEFAULT_REPLACEMENTS = {"\u2014": ", ", "\u2019": "'", "\u201c": '"', "\u201d": '"'}
+DEFAULT_REPLACEMENTS = {"\u2014": "-", "\u2019": "'", "\u201c": '"', "\u201d": '"'}
 
 
 class Memo:
